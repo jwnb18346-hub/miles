@@ -7,6 +7,74 @@
   "enIntro": "I'm MILES, an independent creator working between creativity and technology.\n\nI build moving images with AI and products with code, bringing ideas from concept into reality.\n\nFrom characters, scenes and stories to web development, systems integration and content operations, I explore different forms of digital creation.\n\nI've contributed to content for Douyin and WeChat Channels, with individual works reaching 400,000+ views.\n\nBeyond creating, I make things happen.",
   "projects": [
     {
+      "slug": "realistic-emotion",
+      "title": "仿真人情感视频",
+      "enTitle": "Realistic emotional storytelling",
+      "category": "realistic",
+      "tags": [
+        "仿真人情感视频"
+      ],
+      "enTags": [
+        "Realistic emotional storytelling"
+      ],
+      "year": "2026",
+      "format": "16:9 · 1280×720",
+      "duration": "00:35",
+      "video": "media/web/realistic-emotion.mp4",
+      "poster": "assets/poster-realistic-emotion.jpg",
+      "description": "仿真人情感视频作品。",
+      "enDescription": "A realistic emotional storytelling video.",
+      "scope": "视频作品展示",
+      "enScope": "Video showcase",
+      "assets": [
+        "assets/realistic-emotion-still-01.jpg",
+        "assets/realistic-emotion-still-02.jpg",
+        "assets/realistic-emotion-still-03.jpg"
+      ],
+      "captions": [
+        "成片静帧 / 01",
+        "成片静帧 / 02",
+        "成片静帧 / 03"
+      ],
+      "portrait": false,
+      "webOptimized": true
+    },
+    {
+      "slug": "october-27",
+      "title": "东方神话 · 天宫对峙",
+      "enTitle": "Eastern mythology · Celestial standoff",
+      "category": "fantasy",
+      "tags": [
+        "东方神话",
+        "场景氛围"
+      ],
+      "enTags": [
+        "EASTERN MYTHOLOGY",
+        "ATMOSPHERE"
+      ],
+      "year": "2026",
+      "format": "16:9 · 1280×720",
+      "duration": "00:27",
+      "video": "media/web/october-27.mp4",
+      "poster": "assets/poster-october-27.jpg",
+      "description": "披甲角色面对云海天宫与列阵人群，呈现东方神话场景的对峙氛围。",
+      "enDescription": "An armored figure faces a celestial palace and assembled ranks above the clouds in an Eastern mythological scene.",
+      "scope": "视频作品展示",
+      "enScope": "Video showcase",
+      "assets": [
+        "assets/october-27-still-01.jpg",
+        "assets/october-27-still-02.jpg",
+        "assets/october-27-still-03.jpg"
+      ],
+      "captions": [
+        "成片静帧 / 01",
+        "成片静帧 / 02",
+        "成片静帧 / 03"
+      ],
+      "portrait": false,
+      "webOptimized": true
+    },
+    {
       "slug": "jewelry",
       "title": "珠宝产品质感",
       "enTitle": "Emerald, in motion.",
@@ -44,9 +112,151 @@
       ]
     },
     {
+      "slug": "ecommerce",
+      "title": "数字人口播",
+      "enTitle": "Digital Human Product Demo",
+      "category": "product",
+      "tags": [
+        "数字人口播",
+        "商品展示",
+        "竖屏"
+      ],
+      "enTags": [
+        "DIGITAL HUMAN",
+        "PRODUCT DEMO",
+        "VERTICAL VIDEO"
+      ],
+      "year": "2026",
+      "format": "9:16 · 720×1274",
+      "duration": "00:30",
+      "video": "media/ecommerce.mp4",
+      "poster": "assets/poster-ecommerce.jpg",
+      "description": "面向移动端观看的产品演示，使用竖屏构图保留展示动作与商品细节。",
+      "enDescription": "A vertical product demonstration made for mobile viewing, keeping performance and product details in frame.",
+      "scope": "人物与产品资产、生成与剪辑",
+      "enScope": "Character & product assets, generation & editing",
+      "assets": [
+        "assets/ecommerce-asset-01.jpg",
+        "assets/ecommerce-asset-02.jpg"
+      ],
+      "captions": [
+        "电商口播 / 人物资产",
+        "电商口播 / 产品资产"
+      ]
+    },
+    {
+      "slug": "not-sad-mv",
+      "title": "我不难过",
+      "enTitle": "Not Sad",
+      "category": "mv",
+      "tags": [
+        "vibe 视频大赏",
+        "MV 二创"
+      ],
+      "enTags": [
+        "VIBE VIDEO SHOWCASE",
+        "MV REINTERPRETATION"
+      ],
+      "year": "2026",
+      "format": "16:9 · 1280×720",
+      "duration": "00:30",
+      "video": "media/web/not-sad-mv.mp4",
+      "poster": "assets/poster-not-sad-mv.jpg",
+      "description": "《我不难过》副歌 30 秒 MV 二创，7–21 秒为清唱段。",
+      "enDescription": "A 30-second chorus MV reinterpretation, with an a cappella passage from 7 to 21 seconds.",
+      "scope": "视频作品展示",
+      "enScope": "Video showcase",
+      "assets": [
+        "assets/not-sad-mv-still-01.jpg",
+        "assets/not-sad-mv-still-02.jpg",
+        "assets/not-sad-mv-still-03.jpg"
+      ],
+      "captions": [
+        "成片静帧 / 01",
+        "成片静帧 / 02",
+        "成片静帧 / 03"
+      ],
+      "portrait": false,
+      "webOptimized": true
+    },
+    {
+      "slug": "ai-anime",
+      "year": "2026",
+      "webOptimized": true,
+      "video": "media/web/ai-anime.mp4",
+      "poster": "assets/poster-ai-anime.jpg",
+      "assets": [
+        "assets/ai-anime-still-01.jpg",
+        "assets/ai-anime-still-02.jpg",
+        "assets/ai-anime-still-03.jpg",
+        "assets/ai-anime-still-04.jpg",
+        "assets/ai-anime-still-05.jpg"
+      ],
+      "captions": [
+        "成片静帧 / 01",
+        "成片静帧 / 02",
+        "成片静帧 / 03",
+        "成片静帧 / 04",
+        "成片静帧 / 05"
+      ],
+      "title": "AI日漫",
+      "enTitle": "AI Anime",
+      "category": "animation",
+      "tags": [
+        "二维动画"
+      ],
+      "enTags": [
+        "AI Animation"
+      ],
+      "format": "816×452",
+      "duration": "00:27",
+      "description": "通过 AI 辅助完成日式二维动画风格的视觉创作，重点展示人物表现、场景氛围、画面风格及动态镜头效果。",
+      "enDescription": "An AI-assisted work in a Japanese 2D animation style, exploring character performance, atmosphere, visual style and camera movement.",
+      "scope": "人物表现、场景氛围与动态镜头",
+      "enScope": "Character performance, atmosphere and camera movement"
+    },
+    {
+      "slug": "liaozhai",
+      "year": "2026",
+      "webOptimized": true,
+      "video": "media/web/liaozhai.mp4",
+      "poster": "assets/poster-liaozhai.jpg",
+      "assets": [
+        "assets/liaozhai-still-01.jpg",
+        "assets/liaozhai-still-02.jpg",
+        "assets/liaozhai-still-03.jpg",
+        "assets/liaozhai-still-04.jpg",
+        "assets/liaozhai-still-05.jpg"
+      ],
+      "captions": [
+        "成片静帧 / 01",
+        "成片静帧 / 02",
+        "成片静帧 / 03",
+        "成片静帧 / 04",
+        "成片静帧 / 05"
+      ],
+      "title": "聊斋动漫",
+      "enTitle": "Liaozhai Animation",
+      "category": "liaozhai",
+      "tags": [
+        "东方志怪"
+      ],
+      "enTags": [
+        "Chinese Fantasy Animation"
+      ],
+      "format": "16:9 · 1280×720",
+      "duration": "00:30",
+      "description": "以中国古典志怪故事为创作方向，结合传统东方美术风格与 AI 动画制作流程，通过人物、场景和镜头设计呈现具有东方审美的志怪故事。",
+      "enDescription": "Inspired by classical Chinese tales of the supernatural, this work combines traditional Chinese art with an AI animation workflow to tell a strange tale through character, setting and cinematography.",
+      "scope": "人物、场景与镜头设计",
+      "enScope": "Character, environment and shot design",
+      "excerptNote": "完整作品较长，网站展示30秒精选片段。",
+      "enExcerptNote": "The full work is longer. This website presents a selected 30-second excerpt."
+    },
+    {
       "slug": "digital-human",
-      "title": "数字人叙事",
-      "enTitle": "A character after dark.",
+      "title": "仿真人",
+      "enTitle": "Realistic Character",
       "category": "narrative",
       "tags": [
         "人物资产",
@@ -74,39 +284,6 @@
       "captions": [
         "人物资产图",
         "人物四视图"
-      ]
-    },
-    {
-      "slug": "ecommerce",
-      "title": "AI 电商口播",
-      "enTitle": "Made for the small screen.",
-      "category": "product",
-      "tags": [
-        "电商口播",
-        "商品展示",
-        "竖屏"
-      ],
-      "enTags": [
-        "E-COMMERCE",
-        "PRODUCT DEMO",
-        "VERTICAL VIDEO"
-      ],
-      "year": "2026",
-      "format": "9:16 · 720×1274",
-      "duration": "00:30",
-      "video": "media/ecommerce.mp4",
-      "poster": "assets/poster-ecommerce.jpg",
-      "description": "面向移动端观看的产品演示，使用竖屏构图保留展示动作与商品细节。",
-      "enDescription": "A vertical product demonstration made for mobile viewing, keeping performance and product details in frame.",
-      "scope": "人物与产品资产、生成与剪辑",
-      "enScope": "Character & product assets, generation & editing",
-      "assets": [
-        "assets/ecommerce-asset-01.jpg",
-        "assets/ecommerce-asset-02.jpg"
-      ],
-      "captions": [
-        "电商口播 / 人物资产",
-        "电商口播 / 产品资产"
       ]
     },
     {
@@ -141,6 +318,109 @@
       ]
     },
     {
+      "slug": "white-model",
+      "title": "白模视频",
+      "enTitle": "White Model Animation",
+      "category": "white-model",
+      "tags": [
+        "白模视频"
+      ],
+      "enTags": [
+        "WHITE MODEL ANIMATION"
+      ],
+      "year": "2026",
+      "format": "16:9 / 9:16",
+      "duration": "00:08 / 00:12 / 00:08",
+      "video": "media/white-model.mp4",
+      "poster": "assets/poster-white-model.jpg",
+      "description": "同一项目保留横屏与竖屏白模动画，并收录最终成片。",
+      "enDescription": "This project brings together the landscape and portrait white model animations and the finished film.",
+      "scope": "横屏白模、竖屏白模与最终成片",
+      "enScope": "Landscape and portrait white models and the finished film",
+      "assets": [
+        "assets/white-model-still-01.jpg",
+        "assets/white-model-still-02.jpg",
+        "assets/white-model-still-03.jpg",
+        "assets/poster-vibe-awards.jpg",
+        "assets/vibe-awards-still-01.jpg",
+        "assets/vibe-awards-still-02.jpg",
+        "assets/vibe-awards-still-03.jpg",
+        "assets/poster-white-model-finished.jpg",
+        "assets/white-model-finished-still-01.jpg",
+        "assets/white-model-finished-still-02.jpg"
+      ],
+      "captions": [
+        "成片静帧 / 01",
+        "成片静帧 / 02",
+        "成片静帧 / 03",
+        "竖屏白模 / 封面",
+        "竖屏白模 / 01",
+        "竖屏白模 / 02",
+        "竖屏白模 / 03",
+        "最终成片 / 封面",
+        "最终成片 / 01",
+        "最终成片 / 02"
+      ],
+      "portrait": false,
+      "webOptimized": true,
+      "filmTitle": "横屏白模动画",
+      "enFilmTitle": "Landscape White Model",
+      "filmFormat": "16:9 · 1920×1080",
+      "filmDuration": "00:08",
+      "versions": [
+        {
+          "id": "film-vertical",
+          "filmTitle": "竖屏白模动画",
+          "enFilmTitle": "Portrait White Model",
+          "video": "media/vibe-awards.mp4",
+          "poster": "assets/poster-vibe-awards.jpg",
+          "filmFormat": "9:16 · 720×1280",
+          "filmDuration": "00:12",
+          "portrait": true
+        },
+        {
+          "id": "film-finished",
+          "filmTitle": "最终成片",
+          "enFilmTitle": "Finished Film",
+          "video": "media/web/white-model-finished.mp4",
+          "poster": "assets/poster-white-model-finished.jpg",
+          "filmFormat": "16:9 · 1280×720",
+          "filmDuration": "00:08"
+        }
+      ]
+    },
+    {
+      "slug": "showreel",
+      "title": "SHOWREEL",
+      "enTitle": "SHOWREEL",
+      "category": "reel",
+      "tags": [
+        "商业视觉",
+        "人物",
+        "混剪"
+      ],
+      "enTags": [
+        "SELECTED WORKS",
+        "CHARACTER",
+        "EDITING"
+      ],
+      "year": "2026",
+      "format": "16:9 · 960×540",
+      "duration": "00:50",
+      "video": "media/showreel-540.mp4",
+      "poster": "assets/poster-showreel.jpg",
+      "description": "把现有作品集中为一条 50 秒混剪，作为作品集的整体观看入口。",
+      "enDescription": "A 50-second edit bringing the existing work together: product visuals, characters and narrative.",
+      "scope": "混剪成片 1 条",
+      "enScope": "One edited showreel",
+      "assets": [
+        "assets/poster-showreel.jpg"
+      ],
+      "captions": [
+        "Showreel / 成片静帧"
+      ]
+    },
+    {
       "slug": "characters",
       "title": "游戏角色视觉开发",
       "enTitle": "Characters, imagined.",
@@ -172,206 +452,6 @@
         "角色探索 / 01",
         "角色探索 / 02"
       ]
-    },
-    {
-      "slug": "showreel",
-      "title": "Showreel",
-      "enTitle": "A little bit of everything.",
-      "category": "reel",
-      "tags": [
-        "商业视觉",
-        "人物",
-        "混剪"
-      ],
-      "enTags": [
-        "SELECTED WORKS",
-        "CHARACTER",
-        "EDITING"
-      ],
-      "year": "2026",
-      "format": "16:9 · 960×540",
-      "duration": "00:50",
-      "video": "media/showreel-540.mp4",
-      "poster": "assets/poster-showreel.jpg",
-      "description": "把现有作品集中为一条 50 秒混剪，作为作品集的整体观看入口。",
-      "enDescription": "A 50-second edit bringing the existing work together: product visuals, characters and narrative.",
-      "scope": "混剪成片 1 条",
-      "enScope": "One edited showreel",
-      "assets": [
-        "assets/poster-showreel.jpg"
-      ],
-      "captions": [
-        "Showreel / 成片静帧"
-      ]
-    },
-    {
-      "slug": "realistic-emotion",
-      "title": "仿真人情感视频",
-      "enTitle": "Realistic emotional storytelling",
-      "category": "realistic",
-      "tags": [
-        "仿真人情感视频"
-      ],
-      "enTags": [
-        "Realistic emotional storytelling"
-      ],
-      "year": "2026",
-      "format": "16:9 · 1920×1080",
-      "duration": "00:35",
-      "video": "media/realistic-emotion.mp4",
-      "poster": "assets/poster-realistic-emotion.jpg",
-      "description": "仿真人情感视频作品。",
-      "enDescription": "A realistic emotional storytelling video.",
-      "scope": "视频作品展示",
-      "enScope": "Video showcase",
-      "assets": [
-        "assets/realistic-emotion-still-01.jpg",
-        "assets/realistic-emotion-still-02.jpg",
-        "assets/realistic-emotion-still-03.jpg"
-      ],
-      "captions": [
-        "成片静帧 / 01",
-        "成片静帧 / 02",
-        "成片静帧 / 03"
-      ],
-      "portrait": false,
-      "webOptimized": true
-    },
-    {
-      "slug": "white-model",
-      "title": "白模视频",
-      "enTitle": "White-model animation",
-      "category": "white-model",
-      "tags": [
-        "白模视频"
-      ],
-      "enTags": [
-        "White-model animation"
-      ],
-      "year": "2026",
-      "format": "16:9 · 1920×1080",
-      "duration": "00:08",
-      "video": "media/white-model.mp4",
-      "poster": "assets/poster-white-model.jpg",
-      "description": "白模视频作品。",
-      "enDescription": "A white-model animation study.",
-      "scope": "视频作品展示",
-      "enScope": "Video showcase",
-      "assets": [
-        "assets/white-model-still-01.jpg",
-        "assets/white-model-still-02.jpg",
-        "assets/white-model-still-03.jpg"
-      ],
-      "captions": [
-        "成片静帧 / 01",
-        "成片静帧 / 02",
-        "成片静帧 / 03"
-      ],
-      "portrait": false,
-      "webOptimized": true
-    },
-    {
-      "slug": "vibe-awards",
-      "title": "白模视频 · 竖屏",
-      "enTitle": "White-model animation · Vertical",
-      "category": "white-model",
-      "tags": [
-        "白模视频"
-      ],
-      "enTags": [
-        "WHITE-MODEL ANIMATION"
-      ],
-      "year": "2026",
-      "format": "9:16 · 720×1280",
-      "duration": "00:12",
-      "video": "media/vibe-awards.mp4",
-      "poster": "assets/poster-vibe-awards.jpg",
-      "description": "竖屏白模视频作品；原素材无音轨。",
-      "enDescription": "A vertical white-model animation. The supplied source has no audio track.",
-      "scope": "视频作品展示",
-      "enScope": "Video showcase",
-      "assets": [
-        "assets/vibe-awards-still-01.jpg",
-        "assets/vibe-awards-still-02.jpg",
-        "assets/vibe-awards-still-03.jpg"
-      ],
-      "captions": [
-        "成片静帧 / 01",
-        "成片静帧 / 02",
-        "成片静帧 / 03"
-      ],
-      "portrait": true,
-      "webOptimized": true
-    },
-    {
-      "slug": "not-sad-mv",
-      "title": "我不难过 · MV 二创",
-      "enTitle": "Not Sad · MV reinterpretation",
-      "category": "mv",
-      "tags": [
-        "vibe 视频大赏",
-        "MV 二创"
-      ],
-      "enTags": [
-        "VIBE VIDEO SHOWCASE",
-        "MV REINTERPRETATION"
-      ],
-      "year": "2026",
-      "format": "16:9 · 1920×1080",
-      "duration": "00:30",
-      "video": "media/not-sad-mv.mp4",
-      "poster": "assets/poster-not-sad-mv.jpg",
-      "description": "《我不难过》副歌 30 秒 MV 二创，7–21 秒为清唱段。",
-      "enDescription": "A 30-second chorus MV reinterpretation, with an a cappella passage from 7 to 21 seconds.",
-      "scope": "视频作品展示",
-      "enScope": "Video showcase",
-      "assets": [
-        "assets/not-sad-mv-still-01.jpg",
-        "assets/not-sad-mv-still-02.jpg",
-        "assets/not-sad-mv-still-03.jpg"
-      ],
-      "captions": [
-        "成片静帧 / 01",
-        "成片静帧 / 02",
-        "成片静帧 / 03"
-      ],
-      "portrait": false,
-      "webOptimized": true
-    },
-    {
-      "slug": "october-27",
-      "title": "东方神话 · 天宫对峙",
-      "enTitle": "Eastern mythology · Celestial standoff",
-      "category": "fantasy",
-      "tags": [
-        "东方神话",
-        "场景氛围"
-      ],
-      "enTags": [
-        "EASTERN MYTHOLOGY",
-        "ATMOSPHERE"
-      ],
-      "year": "2026",
-      "format": "16:9 · 1920×1080",
-      "duration": "00:27",
-      "video": "media/october-27.mp4",
-      "poster": "assets/poster-october-27.jpg",
-      "description": "披甲角色面对云海天宫与列阵人群，呈现东方神话场景的对峙氛围。",
-      "enDescription": "An armored figure faces a celestial palace and assembled ranks above the clouds in an Eastern mythological scene.",
-      "scope": "视频作品展示",
-      "enScope": "Video showcase",
-      "assets": [
-        "assets/october-27-still-01.jpg",
-        "assets/october-27-still-02.jpg",
-        "assets/october-27-still-03.jpg"
-      ],
-      "captions": [
-        "成片静帧 / 01",
-        "成片静帧 / 02",
-        "成片静帧 / 03"
-      ],
-      "portrait": false,
-      "webOptimized": true
     }
   ]
 }

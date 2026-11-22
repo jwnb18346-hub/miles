@@ -30,7 +30,8 @@ execFileSync(process.execPath, [path.join(root, 'build.mjs')], {
 });
 const projects = JSON.parse(readFileSync(path.join(root, 'content.json'), 'utf8')).projects;
 for (const project of projects) {
-  for (const file of [`work/${project.slug}/index.html`, project.video, project.poster, ...project.assets].filter(Boolean)) {
+  const variants = (project.versions || []).flatMap(({video, poster}) => [video, poster]);
+  for (const file of [`work/${project.slug}/index.html`, project.video, project.poster, ...project.assets, ...variants].filter(Boolean)) {
     if (!existsSync(path.join(stage, file))) throw new Error(`作品文件缺失：${file}`);
   }
 }
