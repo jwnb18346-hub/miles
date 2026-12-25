@@ -3,8 +3,8 @@
   "owner": "朱先生",
   "email": "pfrzjw666@qq.com",
   "location": "深圳",
-  "intro": "我是 MILES，做 AI 视频和自动化。\n\n我把一张戒指白底图做成 15 秒广告，让光线扫过祖母绿的切面。\n\n我用 n8n 和 Coze 批量制作商品图和海报，也用 AI 辅助开发英语学习网站和 SaaS 网站。\n\n我运营过抖音和微信视频号，参与制作的单条视频播放量超过 40 万次。",
-  "enIntro": "I’m MILES. I make AI videos and build automated workflows.\n\nI turned a photo of an emerald ring into a 15-second ad, animating the light across its facets.\n\nI use n8n and Coze to generate product images in batches. I also used AI to build an English learning site and a SaaS site.\n\nI’ve run Douyin and WeChat Channels accounts. One video I worked on drew 400,000+ views.",
+  "intro": "我是 MILES，做 AI 视频和自动化。\n\n我把一张戒指白底图做成 15 秒广告，让光线扫过祖母绿的切面。\n\n我用 n8n 和 Coze 批量制作商品图和海报，也用 AI 辅助开发英语学习网站和 SaaS 网站。\n\n我运营过抖音和微信视频号，具备内容策划、用户需求分析及视觉审美能力。",
+  "enIntro": "I’m MILES. I make AI videos and build automated workflows.\n\nI turned a photo of an emerald ring into a 15-second ad, animating the light across its facets.\n\nI use n8n and Coze to generate product images in batches. I also used AI to build an English learning site and a SaaS site.\n\nI’ve run Douyin and WeChat Channels accounts. I plan content, analyse user needs and have an eye for design.",
   "projects": [
     {
       "slug": "realistic-emotion",

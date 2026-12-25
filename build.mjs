@@ -24,8 +24,8 @@ const mark = (text, rules) => {
   const phrases = rules.map(([phrase]) => phrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).sort((a,b)=>b.length-a.length);
   return esc(text).replace(new RegExp(phrases.join('|'),'g'), phrase => `<span class="${classes.get(phrase)}">${phrase}</span>`);
 };
-const introZH = [['AI 视频','b-blue'],['自动化','b-blue'],['祖母绿','b-red'],['40 万次','b-red']];
-const introEN = [['AI videos','b-blue'],['automated workflows','b-blue'],['emerald','b-red'],['400,000+','b-red']];
+const introZH = [['AI 视频','b-blue'],['自动化','b-blue'],['祖母绿','b-red'],['视觉审美能力','b-red']];
+const introEN = [['AI videos','b-blue'],['automated workflows','b-blue'],['emerald','b-red'],['an eye for design','b-red']];
 const introMarkup = (value,rules) => value.split('\n\n').map(text=>`<p>${mark(text,rules)}</p>`).join('');
 const introSkills = () => `<div class="intro-skills">${tr('AI 视频制作','AI video')}${tr('工作流自动化','Automation')}${tr('Web 开发','Web development')}</div>`;
 const rich = (zh, en, tag, cls, extra = '') => `<${tag} class="${cls}" data-zh-html="${esc(zh)}" data-en-html="${esc(en)}" ${extra}>${cur(zh, en)}</${tag}>`;
