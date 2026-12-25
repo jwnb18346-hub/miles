@@ -3,8 +3,8 @@
   "owner": "朱先生",
   "email": "pfrzjw666@qq.com",
   "location": "深圳",
-  "intro": "我是 MILES，一名游走于 创意与技术 之间的独立创作者。\n\n用 AI 构建影像，用 代码 实现产品，让想法从概念走向现实。\n\n从人物、场景与故事，到 Web 开发、系统集成与内容运营，我持续探索不同形式的数字创作。\n\n曾参与 抖音、微信视频号 内容制作，作品单条播放量 40 万+。\n\n不止于创作，也致力于实现。",
-  "enIntro": "I'm MILES, an independent creator working between creativity and technology.\n\nI build moving images with AI and products with code, bringing ideas from concept into reality.\n\nFrom characters, scenes and stories to web development, systems integration and content operations, I explore different forms of digital creation.\n\nI've contributed to content for Douyin and WeChat Channels, with individual works reaching 400,000+ views.\n\nBeyond creating, I make things happen.",
+  "intro": "我是 MILES，做 AI 视频和自动化。\n\n我把一张戒指白底图做成 15 秒广告，让光线扫过祖母绿的切面。\n\n我用 n8n 和 Coze 批量制作商品图和海报，也用 AI 辅助开发英语学习网站和 SaaS 网站。\n\n我运营过抖音和微信视频号，参与制作的单条视频播放量超过 40 万次。",
+  "enIntro": "I’m MILES. I make AI videos and build automated workflows.\n\nI turned a photo of an emerald ring into a 15-second ad, animating the light across its facets.\n\nI use n8n and Coze to generate product images in batches. I also used AI to build an English learning site and a SaaS site.\n\nI’ve run Douyin and WeChat Channels accounts. One video I worked on drew 400,000+ views.",
   "projects": [
     {
       "slug": "realistic-emotion",

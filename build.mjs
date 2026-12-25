@@ -24,10 +24,10 @@ const mark = (text, rules) => {
   const phrases = rules.map(([phrase]) => phrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).sort((a,b)=>b.length-a.length);
   return esc(text).replace(new RegExp(phrases.join('|'),'g'), phrase => `<span class="${classes.get(phrase)}">${phrase}</span>`);
 };
-const introZH = [['AI 创作','b-blue'],['Web 开发','b-blue'],['数字产品','b-blue'],['40 万+','b-red'],['创意','b-red'],['实现','b-red']];
-const introEN = [['web development','b-blue'],['400,000+','b-red'],['creativity','b-red'],['make things happen','b-red']];
+const introZH = [['AI 视频','b-blue'],['自动化','b-blue'],['祖母绿','b-red'],['40 万次','b-red']];
+const introEN = [['AI videos','b-blue'],['automated workflows','b-blue'],['emerald','b-red'],['400,000+','b-red']];
 const introMarkup = (value,rules) => value.split('\n\n').map(text=>`<p>${mark(text,rules)}</p>`).join('');
-const introSkills = () => `<div class="intro-skills">${tr('AI 创作','AI creation')}${tr('Web 开发','Web development')}${tr('数字产品','Digital products')}</div>`;
+const introSkills = () => `<div class="intro-skills">${tr('AI 视频制作','AI video')}${tr('工作流自动化','Automation')}${tr('Web 开发','Web development')}</div>`;
 const rich = (zh, en, tag, cls, extra = '') => `<${tag} class="${cls}" data-zh-html="${esc(zh)}" data-en-html="${esc(en)}" ${extra}>${cur(zh, en)}</${tag}>`;
 const projectHref = p => `work/${p.slug}/`;
 const tags = p => `<div class="tags">${p.tags.map((t, i) => tr(t, p.enTags[i], 'span', `tag-pill tag-${i % 3}`)).join('')}</div>`;
@@ -69,7 +69,7 @@ function home() {
   const star = '<span class="c-red">*</span> ';
   const strip = `<span class="strip-set">${STRIP.map(t => `<span>${t}</span>`).join('')}</span>`;
   return `<template id="pass-mascot">${MASCOT}</template><template id="site-mark">${LOGO_BLACK}</template><template id="pass-art"><b>miles</b>${MASCOT}<small>AI VIDEO / CREATOR</small></template>
-<section class="hero" data-hero><div class="rig" data-rig aria-hidden="true"></div>${heroTitle()}<a class="scroll-hint" href="#intro" aria-label="Scroll"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M4 9L12 17L20 9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a><p class="version">(2026) — ${esc(D.name)}, ${tr('深圳', 'Shenzhen')}. ${tr('AI 视频作品集', 'AI video portfolio')}</p></section>
+<section class="hero" data-hero><div class="rig" data-rig aria-hidden="true"></div>${heroTitle()}<a class="scroll-hint" href="#intro" aria-label="Scroll"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M4 9L12 17L20 9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a><p class="version">(2026) — ${esc(D.name)} · ${tr('AI 视频作品集', 'AI video portfolio')}</p></section>
 <section class="intro" id="intro" data-intro><div class="intro-sticky"><div class="intro-center"><div class="intro-text">${rich(star + introMarkup(D.intro, introZH), star + introMarkup(D.enIntro, introEN), 'div', 'intro-body intro-expanded', 'data-words="driven"')}${introSkills()}</div></div><div class="intro-strip"><div class="strip-mask"><div class="strip-track">${strip}${strip.replace('<span class="strip-set"', '<span aria-hidden="true" class="strip-set"')}</div></div></div></div></section>
 <section id="selected">${marquee('FEATURED WORKS', {size: 'mega', overlay: `<a class="pill pill-redbg shadow" href="work/">${tr('所有作品', 'all works')}&nbsp;↗</a>`, tag: 'div'})}${mainProjects.map(featured).join('')}<div class="all-works"><a class="pill pill-redbg shadow ring-pill" href="work/">${tr('查看全部作品', 'see all works')}&nbsp;↗</a></div></section>
 <section class="home-foot"><div class="home-foot-top"><div class="elsewhere"><p class="label-sm">Elsewhere</p><ul><li><a href="mailto:${esc(D.email)}">Mail ↗</a></li><li><a href="resume.pdf">Résumé ↗</a></li><li><a href="work/">Work ↗</a></li></ul></div><div><a class="contact-link" href="about/#contact">${tr('联系页面', 'Contact page')}&nbsp;→</a> <a class="pill pill-blue shadow talk-mobile" href="mailto:${esc(D.email)}">${tr('聊一聊', 'let’s talk')}&nbsp;↗</a></div></div>${marquee(esc(D.email.toUpperCase()), {size: 'mega', star: 'red', flush: true, light: true, overlay: `<a class="pill pill-blue shadow talk-desktop" href="mailto:${esc(D.email)}">${tr('聊一聊', 'let’s talk')}&nbsp;↗</a>`})}</section>`;
@@ -113,12 +113,51 @@ function about() {
   const zhRules = [['MILES', 'b-fg'], ['AI 视频创作者', 'b-blue'], ['深圳', 'pill-red'], ['人物、产品和场景资产', 'serif'], ['动态镜头', 'b-red'], ['后期剪辑', 'b-blue'], ['每一帧里的情绪', 'serif-blue']];
   const zh = '你好，我是 MILES（朱先生），来自深圳的 AI 视频创作者。从人物、产品和场景资产到动态镜头与后期剪辑，关注产品质感、人物连续性和每一帧里的情绪。';
   const en = 'Hi, I’m MILES, an AI video creator from Shenzhen. I work between character, product and scene assets, moving images and editing — with a love for texture, continuity and emotion.';
-  const tools = [['脚本 / 提示词', 'SCRIPT / PROMPTS', 'ChatGPT · Claude'], ['视觉资产', 'VISUAL ASSETS', 'Midjourney · Stable Diffusion'], ['图生视频', 'IMAGE TO VIDEO', 'Runway · Pika'], ['剪辑 / 合成', 'EDITING', '剪映 · 基础摄影'], ['网站', 'WEB', 'HTML · CSS · 部署']];
+  const experience = [
+    {
+      title: ['新媒体运营与视频制作', 'Social media & video production'],
+      role: ['深圳 · 抖音 / 微信视频号', 'Shenzhen · Douyin / WeChat Channels'],
+      note: ['负责短视频选题、脚本、素材采集、剪辑与发布。制作 AI 短剧时，先确定人物和场景，再逐镜调整提示词，让角色造型和动作在镜头切换时保持连贯。', 'Planned, scripted, edited and published short videos. For AI dramas, I set the characters and scenes before refining each shot to keep appearances and actions consistent across cuts.'],
+      date: '2026.05 — 2026.11'
+    },
+    {
+      title: ['AI 视频创作与后期制作', 'AI video production & editing'],
+      role: ['杭州 · 自由职业', 'Hangzhou · Freelance'],
+      note: ['将脚本拆成分镜，生成角色、场景和动态镜头，完成配音、字幕、特效合成与剪辑。独立搭建和部署作品网站。', 'Turned scripts into storyboards, generated characters, sets and moving shots, then edited the footage with voice-over, captions and effects. Built and deployed a portfolio site.'],
+      date: '2025.09 — 2026.04'
+    },
+    {
+      title: ['电商图片批量生成', 'Batch image generation for e-commerce'],
+      role: ['工作流设计与搭建 · n8n / Coze', 'Workflow design · n8n / Coze'],
+      note: ['为电商团队搭建出图工作流，批量制作商品图和营销海报。同一款商品可以一键切换模特或背景，生成不同场景的宣传素材。', 'Built a workflow that produces product images and promotional posters in batches. The team can swap models or backgrounds in one click to show the same item in different settings.'],
+      date: '2026.11'
+    },
+    {
+      title: ['珠宝广告与数字人口播', 'Jewellery ad & virtual presenter video'],
+      role: ['AI 视频创作 / 后期剪辑', 'AI video production / Editing'],
+      note: ['将白底产品图制作成 15 秒横屏珠宝广告，在暗场中用移动光线呈现祖母绿切面与镶嵌细节。另制作 30 秒竖屏电商视频，将数字人口播与商品特写交替剪辑。', 'Created a 15-second landscape ad from a product photo, using moving light to reveal the emerald’s facets and setting. For a 30-second vertical video, I cut between a virtual presenter and product close-ups.'],
+      date: '2026.06'
+    },
+    {
+      title: ['AI 辅助 Web 开发', 'AI-assisted web development'],
+      role: ['界面设计 / 网站开发与部署', 'Interface design / Development & deployment'],
+      note: ['用 AI 辅助编程，制作英语学习网站、SaaS 网站和个人作品集。在作品集中，将产品原图与成片放在一起，方便对比生成前后的材质与光影。', 'Built an English learning site, a SaaS website and this portfolio with AI-assisted coding. The portfolio pairs source images with finished frames so viewers can compare textures and lighting.'],
+      date: 'WEB'
+    }
+  ];
+  const tools = [
+    ['脚本与分镜', 'SCRIPTS & STORYBOARDS', 'ChatGPT · Claude'],
+    ['视觉生成', 'IMAGE GENERATION', 'Midjourney · Stable Diffusion · ComfyUI'],
+    ['视频生成', 'VIDEO GENERATION', 'Seedance · MiniMax · Runway · Pika'],
+    ['剪辑与合成', 'EDITING & COMPOSITING', '剪映', 'Jianying'],
+    ['工作流自动化', 'WORKFLOW AUTOMATION', 'n8n · Coze'],
+    ['网站开发', 'WEB DEVELOPMENT', 'HTML · CSS · 网站部署', 'HTML · CSS · Deployment']
+  ];
   return `<div class="page-pad about-page"><div class="about-title">${marquee('about', {size: 'huge', star: 'red', tag: 'h1'})}</div><div class="about-body"><section class="about-lead"><div>${rich(introMarkup(D.intro,introZH), introMarkup(D.enIntro,introEN), 'div', 'about-text about-expanded', 'data-words="scroll"')}<a class="about-cv" href="resume.pdf">${tr('查看完整简历', 'VIEW RÉSUMÉ')}&nbsp;↗</a></div><figure class="about-portrait reveal">${ambient('media/digital-human.mp4', 'assets/poster-digital-human.jpg')}<figcaption>${tr('来自作品《仿真人》', 'FROM THE FILM: REALISTIC CHARACTER')}</figcaption></figure></section>
-<section class="about-sec">${tr('工作经历', 'EXPERIENCE', 'p', 'label-sm')}<div><article class="about-row reveal"><div>${tr('AI 视频创作与全流程制作', 'AI video creation & production', 'h3')}${tr('自由职业 · 项目制', 'Freelance · Project-based', 'p')}${tr('辅助脚本创作、分镜拆解和提示词迭代；完成角色、场景与产品视觉资产；负责生成、筛选、音画节奏、字幕、配音与特效合成。', 'Scripts, storyboards and prompt iteration; character, scene and product assets; generation, selection, editing, subtitles, voiceover and compositing.', 'p', 'note')}</div><span class="date">2025.09 — 2026.04</span></article><article class="about-row reveal"><div>${tr('网站搭建与数字内容整合', 'Web & digital content', 'h3')}${tr('网站选型、域名解析、服务器配置及内容管理系统部署；将视频、角色资产和项目说明整合为响应式作品集。', 'Website setup, domain configuration, server and content management deployment; combining films, assets and project details into a responsive portfolio.', 'p', 'note')}</div><span class="date">INDEPENDENT PROJECT</span></article></div></section>
-<section class="about-sec">${tr('精选作品', 'SELECTED WORK', 'p', 'label-sm')}<div>${['ai-anime', 'liaozhai', 'white-model'].map(slug => mainProjects.find(p => p.slug === slug)).map(p => `<article class="about-row reveal"><div><h3><a href="${projectHref(p)}">${tr(p.title, p.enTitle)} ↗</a></h3>${tr(p.excerptNote || p.scope, p.enExcerptNote || p.enScope, 'p', 'note')}</div></article>`).join('')}</div></section>
-<section class="about-sec">${tr('工具与技能', 'TOOLSET', 'p', 'label-sm')}<div>${tools.map(([z, e, v]) => `<article class="about-row reveal">${tr(z, e, 'h3')}<span class="date">${esc(v)}</span></article>`).join('')}</div></section>
-<section class="about-end" id="contact"><div class="about-end-top">${tr('聊一聊', 'Let’s talk', 'h2', 'talk-big')}<div class="talk-side">${tr('AI 视频制作 / AI 训练', 'AI video production / AI training', 'p', 'talk-note')}${tr('深圳 · 可异地 · 可长期，可项目制', 'Shenzhen · Open to relocation · Long-term or project-based', 'p', 'talk-note')}</div></div><div class="about-end-links">${tr('在这里找到我', 'Find me here', 'p', 'label-sm')}<ul><li><a href="mailto:${esc(D.email)}">Mail ↗</a></li><li><a href="resume.pdf">Résumé ↗</a></li><li><a href="work/">Work ↗</a></li></ul></div><a class="about-end-mail" href="mailto:${esc(D.email)}">${esc(D.email)}&nbsp;→</a></section></div></div>`;
+<section class="about-sec">${tr('工作与项目经历', 'EXPERIENCE & PROJECTS', 'p', 'label-sm')}<div>${experience.map(({title, role, note, date}) => `<article class="about-row reveal"><div>${tr(...title, 'h3')}${tr(...role, 'p')}${tr(...note, 'p', 'note')}</div><span class="date">${esc(date)}</span></article>`).join('')}</div></section>
+<section class="about-sec">${tr('精选作品', 'SELECTED WORK', 'p', 'label-sm')}<div>${['jewelry', 'ecommerce', 'showreel'].map(slug => mainProjects.find(p => p.slug === slug)).map(p => `<article class="about-row reveal"><div><h3><a href="${projectHref(p)}">${tr(p.title, p.enTitle)} ↗</a></h3>${tr(p.duration + ' · ' + p.description, p.duration + ' · ' + p.enDescription, 'p', 'note')}</div></article>`).join('')}</div></section>
+<section class="about-sec">${tr('工具与技能', 'TOOLSET', 'p', 'label-sm')}<div>${tools.map(([z, e, v, enValue]) => `<article class="about-row reveal">${tr(z, e, 'h3')}${enValue ? tr(v, enValue, 'span', 'date') : `<span class="date">${esc(v)}</span>`}</article>`).join('')}</div></section>
+<section class="about-end" id="contact"><div class="about-end-top">${tr('聊一聊', 'Let’s talk', 'h2', 'talk-big')}<div class="talk-side">${tr('AI 视频制作 / 工作流自动化', 'AI video production / Workflow automation', 'p', 'talk-note')}${tr('可长期合作，也可按项目合作', 'Available for long-term or project work', 'p', 'talk-note')}</div></div><div class="about-end-links">${tr('在这里找到我', 'Find me here', 'p', 'label-sm')}<ul><li><a href="mailto:${esc(D.email)}">Mail ↗</a></li><li><a href="resume.pdf">Résumé ↗</a></li><li><a href="work/">Work ↗</a></li></ul></div><a class="about-end-mail" href="mailto:${esc(D.email)}">${esc(D.email)}&nbsp;→</a></section></div></div>`;
 }
 const bookAssets = D.projects.flatMap(p => p.assets.map((a, i) => ({image: a, caption: p.captions[i], slug: p.slug, title: p.title, enTitle: p.enTitle, category: p.tags[0], enCategory: p.enTags[0]})));
 function studio() {
